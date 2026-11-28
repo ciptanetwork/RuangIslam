@@ -10,7 +10,7 @@ There are two goals: numbers you can use to make your own video in a similar sty
 ## Files
 
 - The reference is usually an upload in the chat (`/mnt/user-data/uploads/...`) or a file in a folder the user has connected. Work from a copy in a working folder, for example `~/ref/src.mp4`. In the Claude app, do not pass third-party files through `/mnt/user-data/outputs`, because media files there are modified (a C2PA manifest is added).
-- The tool is `~/kit/ref_teardown.py`. Install the kit as in step 0 of the `3d-islamic-video` skill (`git clone` the repo that holds this skill, then copy its `kit/` folder). It needs ffmpeg, tesseract, and the Python packages numpy, pillow, scipy and pytesseract.
+- The tool is `~/kit/ref_teardown.py`. Install the kit as in step 0 of the `ruangislam-video` skill (`git clone` the repo that holds this skill, then copy its `kit/` folder). It needs ffmpeg, tesseract, and the Python packages numpy, pillow, scipy and pytesseract.
 
 ## Steps
 
@@ -46,4 +46,4 @@ Write `videoNN-reference-analysis.md` where the user keeps their archive (a clau
 
 - The creator may be named as the source of the reference. Their script is not written out in any document. A quote, if needed at all, is a few words.
 - Facts in the reference video are leads, not sources. The new video uses facts that were checked independently.
-- If the user asked only for an analysis, stop at the output document and its summary. Production belongs to the `3d-islamic-video` skill.
+- If the user asked only for an analysis, stop at the output document and its summary. Production belongs to the `ruangislam-video` skill.

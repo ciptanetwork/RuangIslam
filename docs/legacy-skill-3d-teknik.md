@@ -1,5 +1,7 @@
+> ARSIP: ini isi lama skill (video 3D penjelas mesin). Dipakai hanya sebagai referensi tahapan suara, timing kata, dan render. Skill aktif ada di `skills/ruangislam-video/`.
+
 ---
-name: 3d-islamic-video
+name: ruangislam-video
 description: Makes a short vertical 3D video that explains how a machine or engineered system works (Blender code, AI narration, word-by-word captions) from a script, a topic, or a reference video.
 ---
 
@@ -18,7 +20,7 @@ Reply to the user in the language they write in. English and Indonesian narratio
 1. Install the kit to `~/kit`:
 
    ```bash
-   REPO=https://github.com/<USERNAME-GITHUB-ANDA>/3d-islamic-video-claude-skills
+   REPO=https://github.com/<USERNAME-GITHUB-ANDA>/ruangislam-video-claude-skills
    [ -f ~/kit/VERSION ] || { git clone --depth 1 "$REPO" ~/3dv-repo && cp -r ~/3dv-repo/kit ~/kit; }
    cat ~/kit/VERSION
    ```
@@ -71,7 +73,7 @@ Send one message with: the final script line by line, a short visual plan, the p
 Claude's cloud workspace cannot reach the Higgsfield CDN, so audio is processed in the sandbox (`sandbox_exec`), in `/home/user/jobs/<name>/`. Prepare that folder in the sandbox:
 
 ```bash
-cd /home/user && { [ -d 3dv-repo ] || git clone --depth 1 https://github.com/<USERNAME-GITHUB-ANDA>/3d-islamic-video-claude-skills 3dv-repo; }
+cd /home/user && { [ -d 3dv-repo ] || git clone --depth 1 https://github.com/<USERNAME-GITHUB-ANDA>/ruangislam-video-claude-skills 3dv-repo; }
 mkdir -p jobs/<name> && cp 3dv-repo/kit/audio/*.py jobs/<name>/
 ```
 

@@ -348,7 +348,7 @@ Prices at the time: L40S 71 credits per hour; Eleven v4 about 0.47 credits per 1
 
 | Skill (`skills/` folder) | Trigger | Contents |
 |---|---|---|
-| `3d-islamic-video` | a request for a short 3D islamic explainer from a script or a reference video | the workflow and gates of sections 3 to 10, with references to the kit |
+| `ruangislam-video` | a request for a short 3D islamic explainer from a script or a reference video | the workflow and gates of sections 3 to 10, with references to the kit |
 | `reference-short-teardown` | "study this video" or "analyse this video" for a reference short | step 1, the format of the teardown document, the originality rules |
 | `higgsfield-blender-render` | a scene script ready to render on a rented box | sections 4 and 5, and steps 8 to 11 |
 

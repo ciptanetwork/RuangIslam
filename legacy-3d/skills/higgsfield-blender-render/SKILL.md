@@ -7,7 +7,7 @@ description: Renders a Blender animation (bpy, Cycles) on a rented Higgsfield GP
 
 The GPU box is billed per second while it is running. So everything that can be prepared for free is prepared first, and the box is shut down as soon as the final file has been verified.
 
-This skill uses the kit (the `kit/` folder of the repo that holds this skill) and the job folder prepared by the `3d-islamic-video` skill.
+This skill uses the kit (the `kit/` folder of the repo that holds this skill) and the job folder prepared by the `ruangislam-video` skill.
 
 ## Credit rules
 
@@ -36,7 +36,7 @@ Call rule: a command that waits longer than about 60 seconds fails with "Bad Gat
 1. **Package the job in the sandbox.** The folder `/home/user/jobs/<name>/` already holds `vo_proc.wav` and `words.json` from the voice step. Send the job's own files that are missing or whose md5 differs: `job.env`, the scene script, `script.txt`, `keywords.txt`. Then add the kit code and the font:
 
    ```bash
-   cd /home/user && { [ -d 3dv-repo ] || git clone --depth 1 https://github.com/<USERNAME-GITHUB-ANDA>/3d-islamic-video-claude-skills 3dv-repo; }
+   cd /home/user && { [ -d 3dv-repo ] || git clone --depth 1 https://github.com/ciptanetwork/RuangIslam 3dv-repo; }
    bash 3dv-repo/kit/newjob.sh jobs/<name>
    ```
 

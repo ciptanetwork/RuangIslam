@@ -1,0 +1,4 @@
+{"dur": 14.0, "fps": 30, "words": "words.json", "handle": "@ruangislam",
+ "segments": [{"sid":"S01","kind":"hook"},
+  {"sid":"D01","kind":"dalil","arab":"لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا","source":"QS. Al-Baqarah: 286","t0":3.6,"t1":9.0},
+  {"sid":"S02","kind":"cta"}]}
